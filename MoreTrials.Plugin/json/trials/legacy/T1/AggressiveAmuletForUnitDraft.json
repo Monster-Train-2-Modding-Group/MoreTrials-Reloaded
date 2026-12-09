@@ -1,0 +1,15 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "trials": [
+    {
+      "id": "AggressiveAmuletIForArtifact",
+      "sin": "@AggressiveAmuletI",
+      "rewards": [
+        "CardDraftLevelUpUnitMainOrAllied"
+      ],
+      "pools": [
+        "T1Trials"
+      ]
+    }
+  ]
+}

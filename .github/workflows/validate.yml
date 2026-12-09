@@ -1,0 +1,30 @@
+name: Validate schema
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - Conductor/json/**
+  pull_request:
+    branches:
+      - main
+    paths:
+      - Conductor/json/**
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Install check-jsonschema
+      run: pip install check-jsonschema
+
+    - name: Validate JSON Schema
+      shell: bash
+      run: |
+        shopt -s globstar
+        check-jsonschema Conductor/json/**/*.json --schemafile https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json

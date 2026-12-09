@@ -1,0 +1,107 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "RetributionI",
+			"type": "sin",
+			"names": {
+				"english": "Retribution I"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [spikes] [effect0.status0.power]."
+			},
+			"icon": "@RetributionSinIcon",
+			"icon_small": "@RetributionSinIconSmall",
+			"relic_effects": [
+				"@RetributionSpikesI"
+			]
+		},
+		{
+			"id": "RetributionII",
+			"type": "sin",
+			"names": {
+				"english": "Retribution II"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [spikes] [effect0.status0.power]."
+			},
+			"icon": "@RetributionSinIcon",
+			"icon_small": "@RetributionSinIconSmall",
+			"relic_effects": [
+				"@RetributionSpikesII"
+			]
+		},
+		{
+			"id": "RetributionIII",
+			"type": "sin",
+			"names": {
+				"english": "Retribution III"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [spikes] [effect0.status0.power]."
+			},
+			"icon": "@RetributionSinIcon",
+			"icon_small": "@RetributionSinIconSmall",
+			"relic_effects": [
+				"@RetributionSpikesIII"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "RetributionSpikesI",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "spikes",
+					"count": 2
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "RetributionSpikesII",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "spikes",
+					"count": 4
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "RetributionSpikesIII",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "spikes",
+					"count": 6
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		}
+	],
+	"sprites": [
+		{
+			"id": "RetributionSinIcon",
+			"path": "textures/Sin_Easy_Spikes.png"
+		},
+		{
+			"id": "RetributionSinIconSmall",
+			"path": "textures/Sin_Easy_Spikes.png"
+		}
+	]
+}

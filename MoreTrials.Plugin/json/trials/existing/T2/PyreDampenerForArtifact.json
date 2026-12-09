@@ -1,0 +1,15 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"trials": [
+		{
+			"id": "T2PyreDampenerForArtifact",
+			"sin": "Enemy_LowerEmberT2",
+			"rewards": [
+				"BlessingDraftRewardNoChoice"
+			],
+			"pools": [
+				"T2Trials"
+			]
+		}
+	]
+}

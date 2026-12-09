@@ -1,0 +1,63 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "SavageDeathroar",
+			"type": "sin",
+			"names": {
+				"english": "Savage Deathroar"
+			},
+			"descriptions": {
+				"english": "Enemy units apply [meleeweakness] [effect0.power] to the front friendly unit on [extinguish]."
+			},
+			"icon": "@SavageDeathroarSinIcon",
+			"icon_small": "@SavageDeathroarSinIconSmall",
+			"relic_effects": [
+				"@SavageDeathroarAddMeleeWeaknessOnExtinguish"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "SavageDeathroarAddMeleeWeaknessOnExtinguish",
+			"name": "RelicEffectAddTrigger",
+			"source_team": "heroes",
+			"param_int": 1,
+			"triggers": [
+				"@SavageDeathroarExtinguish"
+			]
+		}
+	],
+	"character_triggers": [
+		{
+			"id": "SavageDeathroarExtinguish",
+			"trigger": "on_death",
+			"hide_visual_and_ignore_silence": true,
+			"effects": ["@SavageDeathroarAddMeleeWeakness"]
+		}
+	],
+	"effects": [
+		{
+			"id": "SavageDeathroarAddMeleeWeakness",
+			"name": "CardEffectAddStatusEffect",
+			"target_mode": "front_in_room",
+			"target_team": "monsters",
+			"param_status_effects": [
+				{
+					"status": "melee weakness",
+					"count": 1
+				}
+			]
+		}
+	],
+	"sprites": [
+		{
+			"id": "SavageDeathroarSinIcon",
+			"path": "textures/SIN_Boss_EnemyRage.png"
+		},
+		{
+			"id": "SavageDeathroarSinIconSmall",
+			"path": "textures/SIN_Boss_EnemyRage.png"
+		}
+	]
+}

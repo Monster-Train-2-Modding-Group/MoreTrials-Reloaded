@@ -1,0 +1,75 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "PurifyingAmulet",
+			"type": "sin",
+			"names": {
+				"english": "Purifying Amulet"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units have half of their debuffs removed at the end of combat."
+			},
+			"icon": "@PurifyingAmuletSinIcon",
+			"icon_small": "@PurifyingAmuletSinIconSmall",
+			"relic_effects": [
+				"@PurifyingAmulet"
+			]
+		},
+		{
+			"id": "PurifyingAmuletII",
+			"type": "sin",
+			"names": {
+				"english": "Purifying Amulet II"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units have their debuffs removed at the end of combat."
+			},
+			"icon": "@PurifyingAmuletSinIcon",
+			"icon_small": "@PurifyingAmuletSinIconSmall",
+			"relic_effects": [
+				"@PurifyingAmuletII"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "PurifyingAmulet",
+			"name": {
+				"id": "@RelicEffectClearStatusEndOfTurn",
+				"mod_reference": "Conductor"
+			},
+			"source_team": "heroes",
+			"param_int": 1,
+			"param_bool": true,
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "PurifyingAmuletII",
+			"name": {
+				"id": "@RelicEffectClearStatusEndOfTurn",
+				"mod_reference": "Conductor"
+			},
+			"source_team": "heroes",
+			"param_int": 1,
+			"param_bool": false,
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		}
+	],
+	"sprites": [
+		{
+			"id": "PurifyingAmuletSinIcon",
+			"path": "textures/Sin_Easy_Purify.png"
+		},
+		{
+			"id": "PurifyingAmuletSinIconSmall",
+			"path": "textures/Sin_Easy_Purify.png"
+		}
+	]
+}

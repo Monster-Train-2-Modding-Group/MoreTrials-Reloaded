@@ -1,0 +1,104 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "ArmorEmblemI",
+			"type": "sin",
+			"names": {
+				"english": "Armor Emblem I"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [armor] [effect0.status0.power]."
+			},
+			"icon": "@ArmorEmblemSinIcon",
+			"icon_small": "@ArmorEmblemSinIconSmall",
+			"relic_effects": [
+				"@ArmorEmblemArmorI"
+			]
+		},
+		{
+			"id": "ArmorEmblemII",
+			"type": "sin",
+			"names": {
+				"english": "Armor Emblem II"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [armor] [effect0.status0.power]."
+			},
+			"icon": "@ArmorEmblemSinIcon",
+			"icon_small": "@ArmorEmblemSinIconSmall",
+			"relic_effects": [
+				"@ArmorEmblemArmorII"
+			]
+		},
+		{
+			"id": "ArmorEmblemIII",
+			"type": "sin",
+			"names": {
+				"english": "Armor Emblem III"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [armor] [effect0.status0.power]."
+			},
+			"icon": "@ArmorEmblemSinIcon",
+			"icon_small": "@ArmorEmblemSinIconSmall",
+			"relic_effects": [
+				"@ArmorEmblemArmorIII"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "ArmorEmblemArmorI",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "armor",
+					"count": 10
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector"
+			]
+		},
+		{
+			"id": "ArmorEmblemArmorII",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "armor",
+					"count": 20
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector"
+			]
+		},
+		{
+			"id": "ArmorEmblemArmorIII",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "armor",
+					"count": 40
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector"
+			]
+		}
+	],
+	"sprites": [
+		{
+			"id": "ArmorEmblemSinIcon",
+			"path": "textures/Sin_Easy_Health.png"
+		},
+		{
+			"id": "ArmorEmblemSinIconSmall",
+			"path": "textures/Sin_Easy_Health.png"
+		}
+	]
+}

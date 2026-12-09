@@ -1,0 +1,67 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "EntropicBreath",
+			"type": "sin",
+			"names": {
+				"english": "Entropic Breath"
+			},
+			"descriptions": {
+				"english": "Add two copies of <b>Entropic Crystals</b> with <b>Rebound</b> and -[effect0.upgrade.costreduction] [ember] to the deck at the start of battle."
+			},
+			"icon": "@EntropicBreathSinIcon",
+			"icon_small": "@EntropicBreathSinIconSmall",
+			"relic_effects": [
+				"@EntropicBreathAddBlights"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "EntropicBreathAddBlights",
+			"name": "RelicEffectAddCardsStartOfBattle",
+			"param_bool": true,
+			"param_bool_2": false,
+			"param_bool_3": false,
+			"param_card_pool": "@EntropicOvergrowthPool",
+			"param_upgrade": "@Minus1EmberAndRebound"
+		}
+	],
+	"card_pools": [
+		{
+			"id": "EntropicOvergrowthPool",
+			"cards": [
+				"TitanCurse",
+				"TitanCurse"
+			]
+		}
+	],
+	"upgrades": [
+		{
+			"id": "Minus1EmberAndRebound",
+			"cost_reduction": 1,
+			"x_cost_reduction": 1,
+			"trait_upgrades": [ "@Rebound" ]
+		}
+	],
+	"traits": [
+		{
+			"id": "Rebound",
+			"name": {
+				"id": "@CardTraitRebound",
+				"mod_reference": "Conductor"
+			}
+		}
+	],
+	"sprites": [
+		{
+			"id": "EntropicBreathSinIcon",
+			"path": "textures/SIN_Hard_Entropy.png"
+		},
+		{
+			"id": "EntropicBreathSinIconSmall",
+			"path": "textures/SIN_Hard_Entropy.png"
+		}
+	]
+}

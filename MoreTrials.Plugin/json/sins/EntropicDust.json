@@ -1,0 +1,76 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "EntropicDust",
+			"type": "sin",
+			"names": {
+				"english": "Entropic Dust"
+			},
+			"descriptions": {
+				"english": "Friendly units enter with [sap] [effect0.status0.power]. Enemy units apply [sap] [effect1.power] to the attacker on [extinguish]."
+			},
+			"icon": "@EntropicDustSinIcon",
+			"icon_small": "@EntropicDustSinIconSmall",
+			"relic_effects": [
+				"@EntropicDustSap",
+				"@EntropicDustAddSapOnDeathTrigger"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "EntropicDustSap",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "monsters",
+			"param_status_effects": [
+				{
+					"status": "debuff",
+					"count": 3
+				}
+			]
+		},
+		{
+			"id": "EntropicDustAddSapOnDeathTrigger",
+			"name": "RelicEffectAddTrigger",
+			"source_team": "heroes",
+			"param_int": 3,
+			"triggers": [
+				"@EntropicDustSapAttackerOnDeath"
+			]
+		}
+	],
+	"character_triggers": [
+		{
+			"id": "EntropicDustSapAttackerOnDeath",
+			"hide_visual_and_ignore_silence": true,
+			"effects": [
+				"@EntropicDustSapAttacker"
+			]
+		}
+	],
+	"effects": [
+		{
+			"id": "EntropicDustSapAttacker",
+			"name": "CardEffectAddStatusEffect",
+			"target_mode": "last_attacker_character",
+			"target_team": "monsters",
+			"param_status_effects": [
+				{
+					"status": "debuff",
+					"count": 3
+				}
+			]
+		}
+	],
+	"sprites": [
+		{
+			"id": "EntropicDustSinIcon",
+			"path": "textures/SIN_Hard_Entropy.png"
+		},
+		{
+			"id": "EntropicDustSinIconSmall",
+			"path": "textures/SIN_Hard_Entropy.png"
+		}
+	]
+}

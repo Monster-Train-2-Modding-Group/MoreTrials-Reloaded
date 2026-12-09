@@ -1,0 +1,146 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "RegenerativeBlessingI",
+			"type": "sin",
+			"names": {
+				"english": "Regenerative Blessing I"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [effect0.power][health] and [regen] [effect1.status0.power]."
+			},
+			"icon": "@RegenerativeBlessingSinIcon",
+			"icon_small": "@RegenerativeBlessingSinIconSmall",
+			"relic_effects": [
+				"@RegenerativeBlessingHealthI",
+				"@RegenerativeBlessingRegenI"
+			]
+		},
+		{
+			"id": "RegenerativeBlessingII",
+			"type": "sin",
+			"names": {
+				"english": "Regenerative Blessing II"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [effect0.power][health] and [regen] [effect1.status0.power]."
+			},
+			"icon": "@RegenerativeBlessingSinIcon",
+			"icon_small": "@RegenerativeBlessingSinIconSmall",
+			"relic_effects": [
+				"@RegenerativeBlessingHealthII",
+				"@RegenerativeBlessingRegenII"
+			]
+		},
+		{
+			"id": "RegenerativeBlessingIII",
+			"type": "sin",
+			"names": {
+				"english": "Regenerative Blessing III"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [effect0.power][health] and [regen] [effect1.status0.power]."
+			},
+			"icon": "@RegenerativeBlessingSinIcon",
+			"icon_small": "@RegenerativeBlessingSinIconSmall",
+			"relic_effects": [
+				"@RegenerativeBlessingHealthIII",
+				"@RegenerativeBlessingRegenIII"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "RegenerativeBlessingHealthI",
+			"name": "@RelicEffectModifyCharacterMaxHealthExcludingSubtypes",
+			"source_team": "heroes",
+			"param_int": 5,
+			"param_trigger": "on_spawn_not_from_card",
+			"param_card_type": "invalid",
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "RegenerativeBlessingRegenI",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "regen",
+					"count": 5
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "RegenerativeBlessingHealthII",
+			"name": "@RelicEffectModifyCharacterMaxHealthExcludingSubtypes",
+			"source_team": "heroes",
+			"param_int": 10,
+			"param_trigger": "on_spawn_not_from_card",
+			"param_card_type": "invalid",
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "RegenerativeBlessingRegenII",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "regen",
+					"count": 10
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "RegenerativeBlessingHealthIII",
+			"name": "@RelicEffectModifyCharacterMaxHealthExcludingSubtypes",
+			"source_team": "heroes",
+			"param_int": 20,
+			"param_trigger": "on_spawn_not_from_card",
+			"param_card_type": "invalid",
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "RegenerativeBlessingRegenIII",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "regen",
+					"count": 20
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		}
+	],
+	"sprites": [
+		{
+			"id": "RegenerativeBlessingSinIcon",
+			"path": "textures/Sin_Easy_Health.png"
+		},
+		{
+			"id": "RegenerativeBlessingSinIconSmall",
+			"path": "textures/Sin_Easy_Health.png"
+		}
+	]
+}

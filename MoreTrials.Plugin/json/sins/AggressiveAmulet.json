@@ -1,0 +1,98 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "AggressiveAmuletI",
+			"type": "sin",
+			"names": {
+				"english": "Aggressive Amulet I"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [effect0.power][attack]."
+			},
+			"icon": "@AggressiveAmuletSinIcon",
+			"icon_small": "@AggressiveAmuletSinIconSmall",
+			"relic_effects": [
+				"@AggressiveAmuletAttackI"
+			]
+		},
+		{
+			"id": "AggressiveAmuletII",
+			"type": "sin",
+			"names": {
+				"english": "Aggressive Amulet II"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [effect0.power][attack]."
+			},
+			"icon": "@AggressiveAmuletSinIcon",
+			"icon_small": "@AggressiveAmuletSinIconSmall",
+			"relic_effects": [
+				"@AggressiveAmuletAttackII"
+			]
+		},
+		{
+			"id": "AggressiveAmuletIII",
+			"type": "sin",
+			"names": {
+				"english": "Aggressive Amulet III"
+			},
+			"descriptions": {
+				"english": "Non-boss enemy units enter with [effect0.power][attack]."
+			},
+			"icon": "@AggressiveAmuletSinIcon",
+			"icon_small": "@AggressiveAmuletSinIconSmall",
+			"relic_effects": [
+				"@AggressiveAmuletAttackIII"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "AggressiveAmuletAttackI",
+			"name": "@RelicEffectModifyCharacterAttackDamage",
+			"source_team": "heroes",
+			"param_int": 4,
+			"param_trigger": "on_spawn_not_from_card",
+			"param_card_type": "invalid",
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "AggressiveAmuletAttackII",
+			"name": "@RelicEffectModifyCharacterAttackDamage",
+			"source_team": "heroes",
+			"param_int": 6,
+			"param_trigger": "on_spawn_not_from_card",
+			"param_card_type": "invalid",
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		},
+		{
+			"id": "AggressiveAmuletAttackIII",
+			"name": "@RelicEffectModifyCharacterAttackDamage",
+			"source_team": "heroes",
+			"param_int": 8,
+			"param_trigger": "on_spawn_not_from_card",
+			"param_card_type": "invalid",
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector",
+				"SubtypesData_Boss"
+			]
+		}
+	],
+	"sprites": [
+		{
+			"id": "AggressiveAmuletSinIcon",
+			"path": "textures/SIN_Easy_Attack.png"
+		},
+		{
+			"id": "AggressiveAmuletSinIconSmall",
+			"path": "textures/SIN_Easy_Attack.png"
+		}
+	]
+}

@@ -1,0 +1,53 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "SavageMist",
+			"type": "sin",
+			"names": {
+				"english": "Savage Mist"
+			},
+			"descriptions": {
+				"english": "When a spell or ability deals damage to a non-boss enemy unit, it attacks immediately"
+			},
+			"icon": "@SavageMistSinIcon",
+			"icon_small": "@SavageMistSinIconSmall",
+			"relic_effects": [
+				"@SavageMistAddEffectOnDamage"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "SavageMistAddEffectOnDamage",
+			"name": "RelicEffectChanceAddEffectOnDamageCardPlayed",
+			"source_team": "heroes",
+			"param_int": 100,
+			"param_effects": [
+				"@SavageMistAttackImmediately"
+			]
+		}
+	],
+	"effects": [
+		{
+			"id": "SavageMistAttackImmediately",
+			"name": {
+				"id": "@CardEffectRunUnitTurn",
+				"mod_reference":  "Conductor"
+			},
+			"target_mode": "self",
+			"target_team": "heroes",
+			"target_ignore_bosses": true
+		}
+	],
+	"sprites": [
+		{
+			"id": "SavageMistSinIcon",
+			"path": "textures/SIN_Boss_EnemyRage.png"
+		},
+		{
+			"id": "SavageMistSinIconSmall",
+			"path": "textures/SIN_Boss_EnemyRage.png"
+		}
+	]
+}

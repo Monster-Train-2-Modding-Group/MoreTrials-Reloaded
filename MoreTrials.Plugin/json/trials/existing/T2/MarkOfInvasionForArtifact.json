@@ -1,0 +1,15 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"trials": [
+		{
+			"id": "T2MarkofInvasionForArtifact",
+			"sin": "Enemy_SpawnHordeT2",
+			"rewards": [
+				"BlessingDraftRewardNoChoice"
+			],
+			"pools": [
+				"T2Trials"
+			]
+		}
+	]
+}

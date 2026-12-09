@@ -1,0 +1,46 @@
+{
+	"$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+	"relics": [
+		{
+			"id": "AncientHate",
+			"type": "sin",
+			"names": {
+				"english": "Ancient Hate"
+			},
+			"descriptions": {
+				"english": "Enemy units enter with [spellshield] [effect0.status0.power]."
+			},
+			"icon": "@AncientHateSinIcon",
+			"icon_small": "@AncientHateSinIconSmall",
+			"relic_effects": [
+				"@AncientHateSpellShield"
+			]
+		}
+	],
+	"relic_effects": [
+		{
+			"id": "AncientHateSpellShield",
+			"name": "RelicEffectAddStatusEffectOnSpawn",
+			"source_team": "heroes",
+			"param_status_effects": [
+				{
+					"status": "spell shield",
+					"count": 2
+				}
+			],
+			"param_excluded_subtypes": [
+				"SubtypesData_TreasureCollector"
+			]
+		}
+	],
+	"sprites": [
+		{
+			"id": "AncientHateSinIcon",
+			"path": "textures/SIN_Easy_SpellShield.png"
+		},
+		{
+			"id": "AncientHateSinIconSmall",
+			"path": "textures/SIN_Easy_SpellShield.png"
+		}
+	]
+}
