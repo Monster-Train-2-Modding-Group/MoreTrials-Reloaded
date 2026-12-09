@@ -71,8 +71,8 @@ Do not play daily challenges with this mod enabled.
 
 ## Attributions
 
-Assets from Monster Train 1 or edited from Monster Train 2.
-Purifying Amulet - <a href="https://www.flaticon.com/free-icons/rosary" title="rosary icons">Rosary icons created by Freepik - Flaticon</a>
+* Assets from Monster Train 1 or edited from Monster Train 2.
+* Purifying Amulet - <a href="https://www.flaticon.com/free-icons/rosary" title="rosary icons">Rosary icons created by Freepik - Flaticon</a>
 
 Mod Icon:
 
