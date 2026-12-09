@@ -4,7 +4,7 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "Conductor"
 name = "MoreTrials"
-versionNumber = "0.0.1"
+versionNumber = "0.1.0"
 description = "Mod adding more trial types and rewards for trials."
 websiteUrl = "https://github.com/Monster-Train-2-Modding-Group/MoreTrials-Reloaded"
 containsNsfwContent = false
