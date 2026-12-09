@@ -23,30 +23,30 @@ MT2 Mod that re-adds trials from MT1 with addditonal reward types for trials alo
 
 ## Trials available
 
-MT1 Trials
+MT1 (Legacy) Trials
 
-    * Aggressive Amulet (Rings 1/2,4/5,7 Non-boss enemy units enter with 4/6/8 attack.)
-    * Ancient Hate (Ring 4/5 Enemy units enter with Spell Shield 2.)
-    * Armor Emblem (Rings 1/2,4/5,7 Non-boss enemy units enter with Armor 10/20/40.)
-    * Retribution (Rings 1/2,4/5,7 Non-boss enemy units enter with Spikes 2/4/6.) 
+  * Aggressive Amulet (Rings 1/2,4/5,7 Non-boss enemy units enter with 4/6/8 attack.)
+  * Ancient Hate (Ring 4/5 Enemy units enter with Spell Shield 2.)
+  * Armor Emblem (Rings 1/2,4/5,7 Non-boss enemy units enter with Armor 10/20/40.)
+  * Retribution (Rings 1/2,4/5,7 Non-boss enemy units enter with Spikes 2/4/6.) 
 
 New Original Trials
 
-    * Regenerative Blessing (Rings 1/2,4/5,7 Non-boss enemy units enter with Regen 5/10/20 and 5/10/20 Health.)
-    * Purifying Amulet (Ring 4/5 Non-boss enemy units have half of their debuffs removed at the end of combat.)
-    * Purifying Amulet (Ring 7 Non-boss enemy units have their debuffs removed at the end of combat.)
+  * Regenerative Blessing (Rings 1/2,4/5,7 Non-boss enemy units enter with Regen 5/10/20 and 5/10/20 Health.)
+  * Purifying Amulet (Ring 4/5 Non-boss enemy units have half of their debuffs removed at the end of combat.)
+  * Purifying Amulet (Ring 7 Non-boss enemy units have their debuffs removed at the end of combat.)
 
 New Ring 7 hard trials
 
-    * Entropic Breath (Add two copies of Entropic Crystals with Rebound and -1 ember to the deck at the start of battle.)
-	* Entropic Dust (Friendly units enter with Sap 3. Enemy units apply Sap 3 to the attacker on Extinguish.)
-	* Savage Deathroar (Enemy units apply Melee Weakness 1 to the front friendly unit on Extinguish.)
-	* Savage Mist (When a spell or ability deals damage to a non-boss enemy unit, it attacks immediately.)
+  * Entropic Breath (Add two copies of Entropic Crystals with Rebound and -1 ember to the deck at the start of battle.)
+  * Entropic Dust (Friendly units enter with Sap 3. Enemy units apply Sap 3 to the attacker on Extinguish.)
+  * Savage Deathroar (Enemy units apply Melee Weakness 1 to the front friendly unit on Extinguish.)
+  * Savage Mist (When a spell or ability deals damage to a non-boss enemy unit, it attacks immediately.)
 
 Reward Types
 
-    * Rings (1/2) also can have trials that grant an additional unit draft.
-    * Rings (4/5) also can have trials that grant an artifact.
+   * Rings (1/2) also can have trials that grant an additional unit draft.
+   * Rings (4/5) also can have trials that grant an artifact.
 
 ## Installation
 
