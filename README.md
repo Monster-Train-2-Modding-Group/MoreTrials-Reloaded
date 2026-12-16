@@ -55,6 +55,15 @@ It is **highly** recommended to use a mod manager (Thunderstore Mod Manager, Gal
 If you don't know which mod manager to choose, then Gale Mod Manager or r2modman are preferred. Gale gives a more modern interface while r2modman UI's is similar to Thunderstore Mod Manager without the advertisements. For more information on how to install mods visit the [wiki tutorial page](https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/wiki/Installing-Mods)
 
 
+## Configuration
+
+| Option Name                            | Description                                  | Default Value |
+| -------------------------------------- | -------------------------------------------- | ------------- |
+| Disable Legacy MT1 Trials              | Disables the MT1 trials not present in MT2   | False         |
+| Disable Trials for Units and Artifacts | Disable Trials for Unit Drafts and Artifacts | False         |
+
+
+
 ## TODO
 
 * Dominion themed Ring 7 trials.

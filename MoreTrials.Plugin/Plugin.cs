@@ -1,11 +1,43 @@
 ﻿using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
+using System.Text;
 using TrainworksReloaded.Core;
 using TrainworksReloaded.Core.Extensions;
 
 namespace MoreTrials.Plugin
 {
+
+    class ConfigDescriptionBuilder
+    {
+        public string English { get; set; } = "";
+        public string French { get; set; } = "";
+        public string German { get; set; } = "";
+        public string Russian { get; set; } = "";
+        public string Portuguese { get; set; } = "";
+        public string Chinese { get; set; } = "";
+        public string Spanish { get; set; } = "";
+        public string ChineseTraditional { get; set; } = "";
+        public string Korean { get; set; } = "";
+        public string Japanese { get; set; } = "";
+
+        public override string ToString()
+        {
+            StringBuilder builder = new();
+            if (!string.IsNullOrEmpty(English)) builder.AppendLine(English);
+            if (!string.IsNullOrEmpty(French)) builder.AppendLine(French);
+            if (!string.IsNullOrEmpty(German)) builder.AppendLine(German);
+            if (!string.IsNullOrEmpty(Russian)) builder.AppendLine(Russian);
+            if (!string.IsNullOrEmpty(Portuguese)) builder.AppendLine(Portuguese);
+            if (!string.IsNullOrEmpty(Chinese)) builder.AppendLine(Chinese);
+            if (!string.IsNullOrEmpty(Spanish)) builder.AppendLine(Spanish);
+            if (!string.IsNullOrEmpty(ChineseTraditional)) builder.AppendLine(ChineseTraditional);
+            if (!string.IsNullOrEmpty(Korean)) builder.AppendLine(Korean);
+            if (!string.IsNullOrEmpty(Japanese)) builder.AppendLine(Japanese);
+            return builder.ToString().TrimEnd();
+        }
+    }
+
     [BepInPlugin(MyPluginInfo.PLUGIN_GUID, MyPluginInfo.PLUGIN_NAME, MyPluginInfo.PLUGIN_VERSION)]
     public class Plugin : BaseUnityPlugin
     {
@@ -82,6 +114,26 @@ namespace MoreTrials.Plugin
                 "json/trials/new/T3/SavageDeathroar.json",
                 "json/trials/new/T3/SavageMist.json"
             ];
+
+            if (Config.Bind<bool>("Trials", "Disable Trials for Units and Artifacts", false,
+              new ConfigDescriptionBuilder
+              {
+                  English = "Disable Trials for Unit Drafts and Artifacts (Trials only for Gold).",
+              }.ToString()).Value)
+            {
+                files.RemoveAll(x => x.Contains("ForArtifact") || x.Contains("ForUnitDraft"));
+            }
+
+            if (Config.Bind<bool>("Trials", "Disable Legacy MT1 Trials", false,
+              new ConfigDescriptionBuilder
+              {
+                  English = "Disable old Monster Train 1 Trials.",
+              }.ToString()).Value)
+            {
+                files.RemoveAll(x => x.Contains("/legacy/"));
+            }
+
+            Logger.LogDebug($"Files selected: {files.Join()}");
 
             return files;
         }
